@@ -10,7 +10,7 @@
 ---
 
 ## Overview
-![](images/2.png)
+![](images/10.png)
 The Down machine starts with a web application that checks whether a supplied URL is accessible. During enumeration, I discovered that the application was vulnerable to a verbose Server-Side Request Forgery (SSRF).
 
 The application used the system `curl` binary to make requests. By exploiting how the application validated URLs and how `curl` handled multiple URLs, I was able to read local files from the server.
