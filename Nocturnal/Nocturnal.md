@@ -502,7 +502,7 @@ root@nocturnal:~# cat root.txt
 **Root flag obtained.**
 
 ---
-![](images/3.png)
+![](images/2.png)
 
 ## 10. Attack Chain Summary
 
