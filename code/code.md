@@ -320,4 +320,3 @@ For the final stage, we abused a path traversal weakness in the privileged backu
 
 **Final Result: CODE – PWNED!**
 
-*Disclaimer: This write-up is intended for educational purposes and authorized Hack The Box lab environments.*
