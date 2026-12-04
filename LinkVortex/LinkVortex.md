@@ -416,4 +416,3 @@ For privilege escalation, we discovered that Bob could execute a root-owned Bash
 
 **Final Result: LINKVORTEX – PWNED!**
 
-*Disclaimer: This walkthrough is intended for educational purposes and authorized Hack The Box environments only.*
