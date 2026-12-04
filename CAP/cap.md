@@ -1,5 +1,5 @@
 # HackTheBox - Cap | PCAP Analysis & Linux Privilege Escalation
-
+![](images/11.png)
 ## Machine Overview
 
 **Cap** is an Easy-level Linux machine on Hack The Box. The challenge focuses on web enumeration, network traffic inspection, credential discovery, and Linux privilege escalation.
@@ -245,7 +245,7 @@ Root flag owned
 
 
 
-
+![](images/21.png)
 ## 7. Final Summary
 
 The Cap machine demonstrated how seemingly harmless network monitoring data can expose sensitive authentication information.
