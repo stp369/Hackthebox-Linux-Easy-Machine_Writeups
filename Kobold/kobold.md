@@ -1,6 +1,6 @@
 
 # Hack The Box — Kobold Write-Up
-![](images/1.png)
+![](imags/1.png)
 
 **Machine:** Kobold  
 **Platform:** Hack The Box  
