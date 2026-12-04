@@ -231,10 +231,7 @@ Further investigation pointed towards two relevant vulnerabilities:
 - CVE-2025-6985
 - CVE-2023-46214
 
-References:
 
-- [CVE-2025-6985 — NVD](https://nvd.nist.gov/vuln/detail/CVE-2025-6985)
-- [CVE-2023-46214 — NVD](https://nvd.nist.gov/vuln/detail/CVE-2023-46214)
 
 The important behavior in this scenario is the ability to use EXSLT document functionality to write content to a file during an XSLT transformation.
 
@@ -575,11 +572,7 @@ The relevant vulnerabilities include:
 
 These issues can allow local attackers to execute arbitrary code with elevated privileges under vulnerable configurations.
 
-References:
 
-- [Qualys — needrestart Vulnerabilities](https://www.qualys.com/2024/11/19/needrestart/needrestart.txt)
-- [LinuxSecurity — needrestart Security Issues](https://linuxsecurity.com/news/security-vulnerabilities/linux-needrestart-utility-flaws-allow-root-access)
-- [CVE-2024-48990 Exploit Reference](https://github.com/ally-petitt/CVE-2024-48990-Exploit/blob/main/README.md)
 
 ### Check the Installed Version
 
