@@ -6,10 +6,6 @@
 **Operating System:** Linux  
 **Main Vulnerabilities:** CVE-2025-24893 — XWiki Unauthenticated RCE, CVE-2024-32019 — Netdata Privilege Escalation
 
-> **Disclaimer:** This write-up is intended for educational purposes and authorized lab environments only. Do not use these techniques against systems without explicit permission.
-
-> **Source attribution:** This write-up is based on research originally published by Axura. Original source: https://4xura.com/writeups-for-ctfs/htb-writeup-editor/  
-> Original license: CC BY-NC-SA 4.0. The original author must be credited. Non-commercial and ShareAlike terms apply.
 
 ---
 ![](images/2.png)
