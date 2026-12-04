@@ -174,6 +174,78 @@ root@cap:~# cat /root/root.txt
 
 ---
 
+Task 1
+
+Hint
+How many TCP ports are open?
+
+3
+
+Submit Task
+Task 2
+
+Hint
+After running a "Security Snapshot", the browser is redirected to a path of the format /[something]/[id], where [id] represents the id number of the scan. What is the [something]?
+
+data
+
+Submit Task
+Task 3
+
+Hint
+Are you able to get to other users' scans?
+
+yes
+
+Submit Task
+Task 4
+
+Hint
+What is the ID of the PCAP file that contains sensative data?
+
+0
+
+Submit Task
+Task 5
+
+Hint
+Which application layer protocol in the pcap file can the sensetive data be found in?
+
+ftp
+
+Submit Task
+Task 6
+
+Hint
+We've managed to collect nathan's FTP password. On what other service does this password work?
+
+ssh
+
+Submit Task
+Submit User Flag
+Submit the flag located in the nathan user's home directory.
+
+User flag owned
+
+Submit Flag
+
+Submit Rating
+Task 8
+
+Hint
+What is the full path to the binary on this machine has special capabilities that can be abused to obtain root privileges?
+
+/usr/bin/python3.8
+
+Submit Task
+Submit Root Flag
+Submit the flag located in root's home directory.
+
+Root flag owned
+
+
+
+
 ## 7. Final Summary
 
 The Cap machine demonstrated how seemingly harmless network monitoring data can expose sensitive authentication information.
