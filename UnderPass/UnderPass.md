@@ -91,7 +91,7 @@ The most useful findings were:
 ![](images/0.png)
 The hostname reference suggests that the target may be running daloRADIUS, a web-based RADIUS management application.
 ![](images/1.png)
-![](images/2.png)
+
 This gives us a new direction for web enumeration.
 
 ## 3. Initial Foothold
@@ -134,7 +134,7 @@ Along with the username, the interface exposed a password hash.
 This was an important discovery because it provided a potential route to authenticate directly to the Linux machine.
 
 ### Cracking the Password Hash
-
+![](images/2.png)
 I copied the retrieved hash and attempted to recover its plaintext value using a password-cracking tool.
 
 Hashcat or John the Ripper can be used for this task, depending on the hash format.
