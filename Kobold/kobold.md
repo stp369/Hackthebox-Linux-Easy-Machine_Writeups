@@ -1,6 +1,7 @@
 
 # Hack The Box — Kobold Write-Up
 ![](images/1.png)
+
 **Machine:** Kobold  
 **Platform:** Hack The Box  
 **Category:** Miscellaneous  
@@ -313,6 +314,7 @@ The directory contained the final flag:
 root.txt
 ```
 ![](images/2.png)
+
 I retrieved it using:
 
 ```bash
