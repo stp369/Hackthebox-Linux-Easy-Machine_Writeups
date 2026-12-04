@@ -306,5 +306,3 @@ For the final stage, we identified that the user could execute `/usr/bin/mosh-se
 5. **Mosh:** Understanding how remote terminal services operate can help identify security weaknesses in their configurations.
 
 **Final Result: UNDERPASS – PWNED!**
-
-*Disclaimer: This walkthrough is intended for educational purposes and authorized Hack The Box environments only.*
