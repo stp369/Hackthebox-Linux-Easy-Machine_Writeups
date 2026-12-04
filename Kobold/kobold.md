@@ -313,7 +313,7 @@ The directory contained the final flag:
 ```text
 root.txt
 ```
-![](images/2.png)
+![](imags/2.png)
 
 I retrieved it using:
 
