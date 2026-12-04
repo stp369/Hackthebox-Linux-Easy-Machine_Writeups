@@ -203,8 +203,7 @@ ben@kobold:~$ cat user.txt
 
 The user flag was successfully retrieved.
 
-```text
-HTB{REDACTED}
+```
 ```
 
 ---
@@ -313,7 +312,7 @@ The directory contained the final flag:
 ```text
 root.txt
 ```
-![](imags/2.png)
+
 
 I retrieved it using:
 
@@ -321,13 +320,14 @@ I retrieved it using:
 # cat root.txt
 ```
 
-```text
-HTB{REDACTED}
+```
 ```
 
 The machine was successfully compromised, completing the attack chain from unauthenticated remote code execution to root access.
 
 ---
+![](imags/2.png)
+
 
 ## 7. Attack Path Summary
 
