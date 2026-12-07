@@ -1,6 +1,7 @@
-
 # **Hack The Box – Topology Write-up**
+
 ![](images/1.png)
+
 **Platform:** Hack The Box  
 **Machine:** Topology  
 **Operating System:** Linux (Ubuntu)  
@@ -376,7 +377,9 @@ uid=0(root) gid=0(root) groups=0(root)
 Root access obtained
 
 The privilege escalation was successful.
+
 ![](images/2.png)
+
 ## **11. Attack Path Summary**
 
 1. **Port scanning**
