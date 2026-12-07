@@ -11,7 +11,7 @@
     
 - Target machine: `10.10.11.224`
     
-- Attacker prompt: `iamwhoiam@stp369`
+
     
 
 _The IP addresses are example replacements. Update them if your current HTB VPN session assigns different addresses._
